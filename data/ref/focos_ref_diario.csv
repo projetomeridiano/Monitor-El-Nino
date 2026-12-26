@@ -6337,6 +6337,7 @@ data,uf,bioma,n
 2026-12-24,SP,Mata Atlântica,2
 2026-12-25,AL,Caatinga,1
 2026-12-25,AL,Mata Atlântica,3
+2026-12-25,AM,Amazônia,3
 2026-12-25,AP,Amazônia,13
 2026-12-25,BA,Caatinga,18
 2026-12-25,BA,Cerrado,9
@@ -6349,12 +6350,15 @@ data,uf,bioma,n
 2026-12-25,MA,Cerrado,69
 2026-12-25,MG,Cerrado,2
 2026-12-25,MG,Mata Atlântica,9
+2026-12-25,MT,Amazônia,1
 2026-12-25,PA,Amazônia,120
 2026-12-25,PB,Caatinga,12
 2026-12-25,PE,Caatinga,11
 2026-12-25,PI,Caatinga,22
 2026-12-25,PI,Cerrado,2
 2026-12-25,RN,Mata Atlântica,2
+2026-12-25,RO,Amazônia,26
+2026-12-25,RR,Amazônia,6
 2026-12-25,SE,Caatinga,1
 2026-12-25,SE,Mata Atlântica,2
 2026-12-25,TO,Cerrado,1
